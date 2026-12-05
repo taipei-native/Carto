@@ -40,6 +40,7 @@ Carto currently supports the following languages:
 * **Français** / French (fr-FR)
 * **Nederlands** / Dutch (nl-NL)
 * **日本語** / Japanese (ja-JP)
+* **한국어** / Korean (ko-KR)
 * **简体中文** / Simplified Chinese (zh-HANS)
 * **正體中文** / Traditional Chinese (zh-HANT)
 
@@ -62,6 +63,7 @@ Finally, sincere thanks to everyone who contributed translations on [Crowdin](ht
 
 * Dutch: **GeraspteGatenKaas**
 * French: **Morgan · Toverux** and **Wateir**
+* Korean: **lion mitchell**, **Pectus Solentis** and **m**
 
 ## Contact
 
@@ -85,15 +87,16 @@ For bug reports or in-depth discussions, please consider using [GitHub Issues](h
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/carto.1699089/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.0.18" />
+	<ModVersion Value="1.0.19" />
 	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.*" />
+	<GameVersion Value="1.7.*" />
 	<!--Dependency for the mod, can be set multiple times-->
 	<Dependency Id="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
-* Fixed the exported Norm16 GeoTIFF files were corrupted.
-* Fixed an issue where the NativeText constructor failed when a zoning type had a title containing a long UTF-8 string. [Reported by ydcn221]
+* Rebuilt the mod for game version 1.7.0f1.
+* Added Korean translations. [Credit: lion mitchell, Pectus Solentis &amp; m]
+* Updated QGIS style presets to version 1.0.19.
 	</ChangeLog>
 	<!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon, buymeacoffee, kofi, crowdin, gitlab-->
 	<ExternalLink Type="discord" Url="https://discord.gg/HTav7ARPs2" />

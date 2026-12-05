@@ -46,6 +46,8 @@
   "Options.Description.FeatureDistrict": "行政區。",
   "Options.Option.FeatureMapTile": " 地圖區塊",
   "Options.Description.FeatureMapTile": "地圖區塊。",
+  "Options.Option.FeatureParkDistrict": "　公園行政區",
+  "Options.Description.FeatureParkDistrict": "公園區域。",
   "Options.Option.SystemBuilding": "建築",
   "Options.Description.SystemBuilding": "建築圖徵，包括建築物、垃圾掩埋場與特化工業區。",
   "Options.Option.FeatureBuilding": " 建築物",

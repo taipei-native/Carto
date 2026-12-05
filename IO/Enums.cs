@@ -260,81 +260,86 @@ namespace Carto.IO
         /// The division of in-game playable area.（地圖區塊，遊戲內可遊玩區域的劃分。）
         /// </summary>
         MapTile = 1 << 6,
-        
+
+        /// <summary>
+        /// The manageable park area introduced in Park Adventures DLC.（Park Adventures DLC 引入的可管理公園。）
+        /// </summary>
+        ParkDistrict = 1 << 7,
+
         /// <summary>
         /// The passage reserved for pedestrians.（路徑，保留給行人通行的通道。）
         /// </summary>
-        Pathway = 1 << 7,
+        Pathway = 1 << 8,
 
         /// <summary>
         /// The tube that carries the fresh water, sewage water or storm water.（管道，輸送自來水、汙水與雨水的線路。）
         /// </summary>
-        Pipe = 1 << 8,
+        Pipe = 1 << 9,
 
         /// <summary>
         /// The private properties' POI.（私人設施的興趣點。）
         /// </summary>
-        POIPrivate = 1 << 9,
+        POIPrivate = 1 << 10,
 
         /// <summary>
         /// The public services' POI.（公共設施的興趣點。）
         /// </summary>
-        POIPublic = 1 << 10,
+        POIPublic = 1 << 11,
 
         /// <summary>
         /// The transportation facilities' POI.（交通設施的興趣點。）
         /// </summary>
-        POITransport = 1 << 11,
+        POITransport = 1 << 12,
 
         /// <summary>
         /// The utility service's POI.（公用設施的興趣點。）
         /// </summary>
-        POIUtility = 1 << 12,
+        POIUtility = 1 << 13,
 
         /// <summary>
         /// The passage primarily reserved for road vehicles.（道路，主要保留給車輛通行的通道。）
         /// </summary>
-        Road = 1 << 13,
+        Road = 1 << 14,
 
         /// <summary>
         /// The public transport route that delivers cargo.（輸送貨物的公共交通路線。）
         /// </summary>
-        RouteCargo = 1 << 14,
+        RouteCargo = 1 << 15,
 
         /// <summary>
         /// The public transport route that delivers passengers.（輸送乘客的公共交通路線。）
         /// </summary>
-        RoutePassenger = 1 << 15,
+        RoutePassenger = 1 << 16,
 
         /// <summary>
         /// The road reserved for aircrafts' taking off & landing purposes.（跑道，用於航空器起降的道路。）
         /// </summary>
-        Runway = 1 << 16,
+        Runway = 1 << 17,
 
         /// <summary>
         /// The placeable surface textures.（表面，可放置的地表紋理。）
         /// </summary>
-        Surface = 1 << 17,
+        Surface = 1 << 18,
 
         /// <summary>
         /// The road that connects aprons, hangers and terminals to the runway.（滑行道，聯絡停機坪、機棚與航廈的道路。）
         /// </summary>
-        Taxiway = 1 << 18,
+        Taxiway = 1 << 19,
 
         /// <summary>
         /// The path trains travel along to.（軌道，列車行駛的路徑。）
         /// </summary>
-        Track = 1 << 19,
+        Track = 1 << 20,
 
         /// <summary>
         /// The path ships travel along to.（航道，船舶航行的路徑。）
         /// </summary>
-        Waterway = 1 << 20,
+        Waterway = 1 << 21,
 
         /// <summary>
         /// The urban planning basic division units.（分區單元，都市計畫的基本單位。）
         /// </summary>
-        Zoning = 1 << 21
+        Zoning = 1 << 22
     }
     
     /// <summary>

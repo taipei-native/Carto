@@ -46,6 +46,8 @@
   "Options.Description.FeatureDistrict": "The districts.",
   "Options.Option.FeatureMapTile": " Map Tile",
   "Options.Description.FeatureMapTile": "The map tiles.",
+  "Options.Option.FeatureParkDistrict": " Park District",
+  "Options.Description.FeatureParkDistrict": "The park areas.",
   "Options.Option.SystemBuilding": "Building",
   "Options.Description.SystemBuilding": "The building features, which includes buildings, specialized industries, and landfills.",
   "Options.Option.FeatureBuilding": " Building",

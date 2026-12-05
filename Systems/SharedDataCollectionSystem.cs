@@ -1702,13 +1702,13 @@ namespace Carto.Systems
                                         {
                                             if (employeeBufferPerWorkplace[k].m_Worker == citizen)
                                             {
-                                                // As of version 1.2.3f1, citizens are paid according to their education level. （截至 1.2.3f1 版本，市民的薪資是根據其教育程度給付。）
+                                                // As of version 1.6.2f1, citizens are paid according to their education level. （截至 1.6.2f1 版本，市民的薪資是根據其教育程度給付。）
                                                 // The salary brackets in a vanilla game are:（遊戲的原始薪資級距如下：）
-                                                // * Uneducated（未受教育）－ ₡1500
-                                                // * Poorly educated（教育不良）－ ₡1800
-                                                // * Educated（受過教育）－ ₡2100
-                                                // * Well educated（教育良好）－ ₡2400
-                                                // * Highly educated（高等教育水準）－ ₡2700
+                                                // * Uneducated（未受教育）－ ₡1200
+                                                // * Poorly educated（教育不良）－ ₡1500
+                                                // * Educated（受過教育）－ ₡2000
+                                                // * Well educated（教育良好）－ ₡2500
+                                                // * Highly educated（高等教育水準）－ ₡3000
                                                 // See `Game.Simulation.PayWageSystem` for more information.（更多資訊請參見 `Game.Simulation.PayWageSystem`。）
                                                 int salary = economyParameter.GetWage(workerData.m_Level);
 

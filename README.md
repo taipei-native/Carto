@@ -51,6 +51,7 @@ Finally, sincere thanks to everyone who contributed translations on [Crowdin](ht
 
 * Dutch: **GeraspteGatenKaas**
 * French: **Morgan · Toverux** and **Wateir**
+* Korean: **lion mitchell**, **Pectus Solentis** and **m**
 
 ## Contact
 

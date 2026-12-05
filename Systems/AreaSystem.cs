@@ -426,6 +426,7 @@ namespace Carto.Systems
             Feature featureFlag = options.Features;
             bool useDistrict = featureFlag.HasFlag(Feature.District);
             bool useMapTile = featureFlag.HasFlag(Feature.MapTile);
+            bool useParkDistrict = featureFlag.HasFlag(Feature.ParkDistrict);
 
             // Build feature queries.（建立圖徵查詢。）
             List<ComponentType> filters = new(_filters);
@@ -435,6 +436,7 @@ namespace Carto.Systems
             };
             if (!useDistrict) filters.Add(ComponentType.ReadOnly<District>());
             if (!useMapTile) filters.Add(ComponentType.ReadOnly<MapTile>());
+            if (!useParkDistrict) filters.Add(ComponentType.ReadOnly<LeisureDistrict>());
             queryDesc.None = filters.ToArray();
             EntityQuery query = GetEntityQuery(queryDesc);
 
@@ -479,6 +481,7 @@ namespace Carto.Systems
                 {
                     districtLookup = GetComponentLookup<District>(true),
                     mapTileLookup = GetComponentLookup<MapTile>(true),
+                    leisureDistrictLookup = GetComponentLookup<LeisureDistrict>(true),
                     nativeLookup = GetComponentLookup<Native>(true),
                     areaEntityMap = areaEntityMap,
                     buildingStats = buildingStats,
@@ -732,6 +735,9 @@ namespace Carto.Systems
             public ComponentLookup<MapTile> mapTileLookup;
 
             [ReadOnly]
+            public ComponentLookup<LeisureDistrict> leisureDistrictLookup;
+
+            [ReadOnly]
             public ComponentLookup<Native> nativeLookup;
 
             [ReadOnly]
@@ -785,6 +791,7 @@ namespace Carto.Systems
 
                 if (districtLookup.TryGetComponent(area, out _)) stat.objectType |= Feature.District;
                 if (mapTileLookup.TryGetComponent(area, out _)) stat.objectType |= Feature.MapTile;
+                if (leisureDistrictLookup.TryGetComponent(area, out _)) stat.objectType |= Feature.ParkDistrict;
 
                 if (mapTileLookup.TryGetComponent(area, out _) && !nativeLookup.TryGetComponent(area, out _))
                 {

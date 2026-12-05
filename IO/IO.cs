@@ -121,7 +121,7 @@ namespace Carto.IO
         public static readonly Feature[] FeatureDisplayOrder = new Feature[]
         {
             // Group A: Area（A 組：區域）
-            Feature.District, Feature.MapTile,
+            Feature.District, Feature.MapTile, Feature.ParkDistrict,
 
             // Group B: Networks（B 組：網路）
             Feature.Runway, Feature.Taxiway, Feature.Road, Feature.Track, Feature.Pathway,
@@ -805,7 +805,7 @@ namespace Carto.IO
             bool usePOI = (options.Systems & System.POI) != 0;
             bool useRoute = (options.Systems & System.Route) != 0;
             bool useZoning = (options.Systems & System.Zoning) != 0;
-            Feature areaFeatures = options.Features & (Feature.District | Feature.MapTile | Feature.Surface);
+            Feature areaFeatures = options.Features & (Feature.District | Feature.MapTile | Feature.ParkDistrict | Feature.Surface);
             Feature buildingFeatures = options.Features & (Feature.Building | Feature.Extractor | Feature.Landfill);
             Feature networkFeatures = options.Features & (Feature.Cable | Feature.Pathway | Feature.Pipe | Feature.Road | Feature.Runway | Feature.Taxiway | Feature.Track | Feature.Waterway);
             Feature poiFeatures = options.Features & (Feature.POIPrivate | Feature.POIPublic | Feature.POITransport | Feature.POIUtility);

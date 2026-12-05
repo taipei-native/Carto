@@ -55,6 +55,7 @@ namespace Carto
             SystemArea = true;
             FeatureDistrict = true;
             FeatureMapTile = true;
+            FeatureParkDistrict = true;
             SystemBuilding = true;
             FeatureBuilding = true;
             FeatureLandfill = true;
@@ -468,6 +469,7 @@ namespace Carto
                 SystemArea = false;
                 FeatureDistrict = false;
                 FeatureMapTile = false;
+                FeatureParkDistrict = false;
                 SystemBuilding = false;
                 FeatureBuilding = false;
                 FeatureLandfill = false;
@@ -507,6 +509,7 @@ namespace Carto
                 SystemArea = true;
                 FeatureDistrict = true;
                 FeatureMapTile = true;
+                FeatureParkDistrict = true;
                 SystemBuilding = true;
                 FeatureBuilding = true;
                 FeatureLandfill = true;
@@ -555,6 +558,15 @@ namespace Carto
         [SettingsUIAdvanced]
         [SettingsUIDisableByCondition(typeof(Settings), nameof(SystemArea), invert: true)]
         public bool FeatureMapTile { get; set; } = true;
+
+        /// <summary>
+        /// Whether to export park districts.
+        /// （是否輸出公園行政區。）
+        /// </summary>
+        [SettingsUISection(FeatureTab, FeatureVectorGroup)]
+        [SettingsUIAdvanced]
+        [SettingsUIDisableByCondition(typeof(Settings), nameof(SystemArea), invert: true)]
+        public bool FeatureParkDistrict { get; set; } = true;
 
         /// <summary>
         /// Whether to export building features.
@@ -1837,6 +1849,7 @@ namespace Carto
                 system |= IO.System.Area;
                 if (FeatureDistrict) feature |= IO.Feature.District;
                 if (FeatureMapTile) feature |= IO.Feature.MapTile;
+                if (FeatureParkDistrict) feature |= IO.Feature.ParkDistrict;
                 if (GeometryBoundaryArea) TryAddVectorKindEntry(vectorKinds, IO.System.Area, IO.VectorKind.Boundary);
                 if (PropertyNameArea) TryAddPropertyEntry(properties, IO.System.Area, IO.Property.Name);
                 if (PropertyAgeArea) TryAddPropertyEntry(properties, IO.System.Area, IO.Property.Age);
